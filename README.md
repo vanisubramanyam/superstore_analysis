@@ -16,7 +16,7 @@ Analyze Superstore sales to find which Region and Category gives highest sales.
 - South: 3,91,721.91
 
 ## Dashboard
-Bar chart in Power BI - Sales by Region
+Dashboard-dashboard.jpeg
 
 ## Skills
 Data Cleaning, SQL Aggregation (GROUP BY, SUM), Data Visualization
